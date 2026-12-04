@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Announcement board of Mangaldan National High School.">
+  <title>Mangaldan National High School</title>
+  <link rel="icon" type="image/png" href="mnhs.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+  <div class="header-brand">
+    <div class="brand-wrap">
+
+      <img src="mnhs.png"
+           alt="Mangaldan National High School Logo"
+           class="school-logo">
+
+      <div class="brand-text">
+
+        <h1>Mangaldan National High School</h1>
+
+        <p style="color: #ffdf00; font-weight: 600;">
+          Knowledge • Excellence • Integrity • Loyalty
+        </p>
+
+        <p>School Notices and Announcements</p>
+
+      </div>
+
+    </div>
+  </div>
+</header>
+
+  <nav class="sidebar" aria-label="Main navigation">
+    <h2></h2>
+    <ul>
+      <li><a href="#notices">Notices</a></li>
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#deadlines">Deadlines</a></li>
+      <li><a href="#submit">Post a notice</a></li>
+      <li><a href="#subscribe">Subscribe</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Notices -->
+    <section id="notices" aria-labelledby="notices-heading">
+      <h2 id="notices-heading">Latest School Notices</h2>
+      <p>These are sample announcements related to Mangaldan National High School.</p>
+
+      <div class="notices">
+        <article class="notice">
+          <h3>Flag Ceremony Reminder</h3>
+          <p class="meta">
+            <time datetime="2026-12-08">8 December 2026</time>
+            &middot;
+            <span class="tag">General</span>
+          </p>
+          <p>All students are reminded to attend the Monday flag ceremony at 7:00 AM in proper uniform.</p>
+        </article>
+
+        <article class="notice">
+          <h3>Quarterly Examination Schedule</h3>
+          <p class="meta">
+            <time datetime="2026-12-10">10 December 2026</time>
+            &middot;
+            <span class="tag">Academic</span>
+          </p>
+          <p>The second quarter examination will begin next week. Students must check their room assignments.</p>
+        </article>
+
+        <article class="notice">
+          <h3>Intramurals Opening Program</h3>
+          <p class="meta">
+            <time datetime="2026-12-12">12 December 2026</time>
+            &middot;
+            <span class="tag">Event</span>
+          </p>
+          <p>The intramurals opening program will be held at the school gymnasium. Participants should arrive early.</p>
+        </article>
+
+        <article class="notice">
+          <h3>School Clean-Up Drive</h3>
+          <p class="meta">
+            <time datetime="2026-12-14">14 December 2026</time>
+            &middot;
+            <span class="tag">General</span>
+          </p>
+          <p>Students are encouraged to join the school clean-up drive to help maintain a safe and clean campus.</p>
+        </article>
+
+        <article class="notice">
+          <h3>Parent-Teacher Meeting</h3>
+          <p class="meta">
+            <time datetime="2026-12-16">16 December 2026</time>
+            &middot;
+            <span class="tag">Event</span>
+          </p>
+          <p>Parents are invited to attend the parent-teacher meeting regarding student progress and school activities.</p>
+        </article>
+
+        <article class="notice">
+          <h3>Library Book Return Reminder</h3>
+          <p class="meta">
+            <time datetime="2026-12-18">18 December 2026</time>
+            &middot;
+            <span class="tag">Academic</span>
+          </p>
+          <p>Borrowed library books must be returned on or before the due date to avoid penalties.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" aria-labelledby="categories-heading">
+      <h2 id="categories-heading">Notice Categories</h2>
+      <p>Available categories for school announcements.</p>
+
+      <ul class="category-list">
+        <li>Academic</li>
+        <li>Event</li>
+        <li>General</li>
+      </ul>
+    </section>
+
+    <!-- Deadlines -->
+    <section id="deadlines" aria-labelledby="deadlines-heading">
+      <h2 id="deadlines-heading">Upcoming Deadlines</h2>
+
+      <div class="table-scroll" role="region" aria-label="Upcoming deadlines table" tabindex="0">
+        <table>
+          <caption>Sample school deadlines for December 2026</caption>
+          <thead>
+            <tr>
+              <th scope="col">Activity</th>
+              <th scope="col">Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Submission of Project in Science</td>
+              <td><time datetime="2026-12-15">15 December 2026</time></td>
+            </tr>
+            <tr>
+              <td>Quarterly Examination</td>
+              <td><time datetime="2026-12-17">17 December 2026</time></td>
+            </tr>
+            <tr>
+              <td>Report Card Distribution</td>
+              <td><time datetime="2026-12-20">20 December 2026</time></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Submit -->
+    <section id="submit" aria-labelledby="submit-heading">
+      <h2 id="submit-heading">Post a School Notice</h2>
+      <p>This form is for practice only. It does not save or send notices yet.</p>
+
+      <form action="#" method="post">
+        <p>
+          <label for="title">Notice Title</label>
+          <input type="text" id="title" name="title" maxlength="100" required>
+        </p>
+
+        <fieldset>
+          <legend>Notice Details</legend>
+
+          <p>
+            <label for="category">Category</label>
+            <select id="category" name="category" required>
+              <option value="">Choose a category</option>
+              <option value="academic">Academic</option>
+              <option value="event">Event</option>
+              <option value="general">General</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </p>
+
+        <p>
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </p>
+
+        <p class="checkbox-line">
+          <input type="checkbox" id="confirm" name="confirm" value="yes" required>
+          <label for="confirm">I confirm that the notice information is correct.</label>
+        </p>
+
+        <button type="submit">Post Notice</button>
+      </form>
+    </section>
+
+    <!-- Subscribe -->
+    <section id="subscribe" aria-labelledby="subscribe-heading">
+      <h2 id="subscribe-heading">Subscribe to School Updates</h2>
+      <p>Enter your email address to practice signing up for school announcements.</p>
+
+      <form action="#" method="post">
+        <p>
+          <label for="subscriber-email">Email Address</label>
+          <input
+            type="email"
+            id="subscriber-email"
+            name="subscriber_email"
+            placeholder="student@example.com"
+            autocomplete="email"
+            required
+          >
+        </p>
+
+        <p class="checkbox-line">
+          <input
+            type="checkbox"
+            id="subscribe-consent"
+            name="subscribe_consent"
+            value="yes"
+            required
+          >
+          <label for="subscribe-consent">I agree to receive school notice updates.</label>
+        </p>
+
+        <button type="submit">Subscribe</button>
+      </form>
+
+      <p class="small-note">This is a demonstration form and does not send or store information.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mangaldan National High School, Mangaldan, Pangasinan</p>
+  </footer>
+
+</body>
+</html>
